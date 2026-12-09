@@ -16,4 +16,8 @@ resources:
   - gateway-class.yaml
   - gateway.yaml
   - gateway.secret.yaml
-  - keycloak.yaml
+
+# replaced by external KC   
+#  - keycloak.yaml
+# replaced by postgres   
+#  - postgres.yaml
