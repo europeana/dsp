@@ -21,7 +21,7 @@ data:
 
   edc.hostname: "issuerservice.dsp-issuer-${ENVIRONMENT}.svc.cluster.local"
   edc.issuer.statuslist.signing.key.alias: "statuslist-signing-key"
-  edc.ih.api.superuser.key: "c3VwZXItdXNlcg==.c3VwZXItc2VjcmV0LWtleQo="
+  edc.ih.api.superuser.key: "${EU_IH_SUPERUSER_KEY}"
   edc.iam.did.web.use.https: "false"
   # Web config
   web.http.port: "10010"
@@ -61,8 +61,8 @@ data:
   # to do this properly, we should probably configure the following properties on the ingress route:
   #    proxy_set_header Host $host;
   #    proxy_set_header X-Forwarded-Proto $scheme;
-  edc.iam.oauth2.issuer: "http://keycloak.dsp-common-${ENVIRONMENT}.svc.cluster.local:8080/realms/mvd"
-  edc.iam.oauth2.jwks.url: "http://keycloak.dsp-common-${ENVIRONMENT}.svc.cluster.local:8080/realms/mvd/protocol/openid-connect/certs"
+  edc.iam.oauth2.issuer: "${EU_KC_HOST}/auth/realms/mvd"
+  edc.iam.oauth2.jwks.url: "${EU_KC_HOST}/auth/realms/mvd/protocol/openid-connect/certs"
 
   JAVA_TOOL_OPTIONS: "-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=1044"
   
