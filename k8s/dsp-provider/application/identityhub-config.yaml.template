@@ -25,7 +25,7 @@ data:
   web.http.path: "/api"
   web.http.identity.port: "7081"
   web.http.identity.path: "/api/identity"
-  web.http.identity.auth.key: "password"
+  web.http.identity.auth.key: "${PROV_IH_APIKEY}"
   web.http.credentials.port: "7082"
   web.http.credentials.path: "/api/credentials"
   web.http.did.port: "7083"
