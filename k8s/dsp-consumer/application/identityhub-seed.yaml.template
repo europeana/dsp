@@ -74,11 +74,11 @@ spec:
               - name: PROVISIONER_CLIENT_ID
                 value: "provisioner"
               - name: PROVISIONER_CLIENT_SECRET
-                value: "provisioner-secret"
+                value: "${EU_KC_PROVISIONER_CLIENT_SECRET}"
               - name: ADMIN_CLIENT_ID
                 value: "admin"
               - name: ADMIN_CLIENT_SECRET
-                value: "edc-v-admin-secret"
+                value: "${EU_KC_ADMIN_CLIENT_SECRET}"
               - name: IH_URL
                 value: "http://identityhub.consumer-${ENVIRONMENT}.svc.cluster.local:7081/api/identity/v1alpha/participants/"
               - name: PARTICIPANT_DID
@@ -88,7 +88,7 @@ spec:
               - name: ISSUER_CLIENT_ID
                 value: "issuer"
               - name: ISSUER_CLIENT_SECRET
-                value: "issuer-secret"
+                value: "${EU_KC_ISSUER_CLIENT_SECRET}"
               - name: ISSUER_ADMIN_URL
                 value: "http://issuerservice.dsp-issuer-${ENVIRONMENT}.svc.cluster.local:10013/api/admin/v1alpha"
           command:
