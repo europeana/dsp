@@ -206,7 +206,7 @@ spec:
               else
                 echo "Writing JWT configuration..."
                 vault write auth/jwt/config \
-                  jwks_url="http://keycloak.dsp-common-${ENVIRONMENT}.svc.cluster.local:8080/realms/mvd/protocol/openid-connect/certs" \
+                  jwks_url="${EU_KC_HOST}/auth/realms/mvd/protocol/openid-connect/certs" \
                   default_role="participant" || { echo "Failed to configure JWT auth."; exit 1; }
                 
                 if [ $? -ne 0 ]; then
@@ -294,7 +294,7 @@ spec:
               
               # 12. Create or update 'AES' key
               SECRET_PATH="secret"
-              SECRET_VALUE="yHo9w6m2KOI3FE7vI+fcN6j86JDQ6V10lJPlv9lLWoE="
+              SECRET_VALUE="${EU_VAULT_AES_ENCRYPTION_KEY}"
               #ensure secrets engine is enabled
               if vault secrets list | grep -E "^${SECRET_PATH}/[[:space:]]+kv" >/dev/null 2>&1; then
                 echo "The Secrets Engine already enabled under the path '${SECRET_PATH}/'"
