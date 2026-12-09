@@ -37,7 +37,7 @@ spec:
           imagePullPolicy: ${IMAGE_PULL_POLICY}
           env:
             - name: KC_HOST
-              value: "http://keycloak.dsp-common-${ENVIRONMENT}.svc.cluster.local:8080"
+              value: "${EU_KC_HOST}"
 
           command:
             - sh
@@ -59,7 +59,7 @@ spec:
               
               # Wait for Keycloak
               echo "Waiting for Keycloak to be ready..."
-              until wget -q --spider "${KC_HOST}/realms/mvd/.well-known/openid-configuration" > /dev/null 2>&1; do
+              until wget -q --spider "${KC_HOST}/auth/realms/mvd/.well-known/openid-configuration" > /dev/null 2>&1; do
                 echo "Keycloak not ready yet, retrying in 2 seconds..."
                 sleep 2
               done
@@ -70,7 +70,7 @@ spec:
           image: curlimages/curl:8.20.0
           env:
               - name: KC_HOST
-                value: "http://keycloak.dsp-common-${ENVIRONMENT}.svc.cluster.local:8080"
+                value: "${EU_KC_HOST}"
               - name: PROVISIONER_CLIENT_ID
                 value: "provisioner"
               - name: PROVISIONER_CLIENT_SECRET
@@ -102,7 +102,7 @@ spec:
               echo "Step 1: Create Consumer Holder in IssuerService"
               echo "================================================"
 
-              ISSUER_TOKEN=$(curl -sf -X POST "${KC_HOST}/realms/mvd/protocol/openid-connect/token" \
+              ISSUER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/mvd/protocol/openid-connect/token" \
                 -H "Content-Type: application/x-www-form-urlencoded" \
                 -d "grant_type=client_credentials" \
                 -d "client_id=${ISSUER_CLIENT_ID}" \
@@ -140,7 +140,7 @@ spec:
               echo "Step 2: Create Consumer Participant Context in IdentityHub"
               echo "================================================"
               
-              PROVISIONER_TOKEN=$(curl -sf -X POST "${KC_HOST}/realms/mvd/protocol/openid-connect/token" \
+              PROVISIONER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/mvd/protocol/openid-connect/token" \
                   -H "Content-Type: application/x-www-form-urlencoded" \
                   -d "grant_type=client_credentials" \
                   -d "client_id=${PROVISIONER_CLIENT_ID}" \
@@ -208,7 +208,7 @@ spec:
                        
               
               
-              ADMIN_TOKEN=$(curl -sf -X POST "${KC_HOST}/realms/mvd/protocol/openid-connect/token" \
+              ADMIN_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/mvd/protocol/openid-connect/token" \
                   -H "Content-Type: application/x-www-form-urlencoded" \
                   -d "grant_type=client_credentials" \
                   -d "client_id=${ADMIN_CLIENT_ID}" \

@@ -148,7 +148,7 @@ spec:
                       "credentials": {
                         "clientId": "'"${ISSUER_CLIENT_ID}"'",
                         "clientSecret": "'"${ISSUER_CLIENT_SECRET}"'",
-                        "tokenUrl": "http://keycloak.dsp-common-${ENVIRONMENT}.svc.cluster.local:8080/realms/mvd/protocol/openid-connect/token"
+                        "tokenUrl": "${EU_KC_HOST}/auth/realms/mvd/protocol/openid-connect/token"
                       },
                       "config": {
                         "secretPath": "v1/participants",
