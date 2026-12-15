@@ -65,9 +65,9 @@ spec:
             - name: KC_HOST
               value: "${EU_KC_HOST}"
             - name: ISSUER_CLIENT_ID
-              value: "${EU_ISSUER_CLIENT_ID}"
+              value: "${EU_KC_ISSUER_CLIENT_ID}"
             - name: ISSUER_CLIENT_SECRET
-              value: "${EU_ISSUER_CLIENT-SECRET}"
+              value: "${EU_KC_ISSUER_CLIENT_SECRET}"
           command:
             - sh
             - -c
@@ -110,8 +110,8 @@ spec:
               PROVISIONER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/mvd/protocol/openid-connect/token" \
                 -H "Content-Type: application/x-www-form-urlencoded" \
                 -d "grant_type=client_credentials" \
-                -d "client_id=${EU_PROVISIONER_CLIENT_ID}" \
-                -d "client_secret=${EU_PROVISIONER_CLIENT_SECRET}" \
+                -d "client_id=${EU_KC_PROVISIONER_CLIENT_ID}" \
+                -d "client_secret=${EU_KC_PROVISIONER_CLIENT_SECRET}" \
                 -d "scope=issuer-admin-api:write" | sed -n 's/.*"access_token":"\([^"]*\)".*/\1/p')
 
               if [ -z "$PROVISIONER_TOKEN" ]; then
