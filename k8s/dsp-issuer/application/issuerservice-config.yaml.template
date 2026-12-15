@@ -21,7 +21,7 @@ data:
 
   edc.hostname: "issuerservice.dsp-issuer-${ENVIRONMENT}.svc.cluster.local"
   edc.issuer.statuslist.signing.key.alias: "statuslist-signing-key"
-  edc.ih.api.superuser.key: "${EU_IH_SUPERUSER_KEY}"
+  edc.ih.api.superuser.key: "${EU_ISSUER_IH_SUPERUSER_KEY}"
   edc.iam.did.web.use.https: "false"
   # Web config
   web.http.port: "10010"

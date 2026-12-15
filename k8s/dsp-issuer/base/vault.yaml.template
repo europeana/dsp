@@ -294,7 +294,7 @@ spec:
               
               # 12. Create or update 'AES' key
               SECRET_PATH="secret"
-              SECRET_VALUE="${EU_VAULT_AES_ENCRYPTION_KEY}"
+              SECRET_VALUE="${EU_ISSUER_VAULT_AES_ENCRYPTION_KEY}"
               #ensure secrets engine is enabled
               if vault secrets list | grep -E "^${SECRET_PATH}/[[:space:]]+kv" >/dev/null 2>&1; then
                 echo "The Secrets Engine already enabled under the path '${SECRET_PATH}/'"
