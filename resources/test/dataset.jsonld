@@ -1,0 +1,194 @@
+{
+    "@context": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.jsonld",
+
+    "@type" : "Dataset",
+    "releaseDate": "2026-01-15",
+    "modificationDate": "2026-12-02",
+    "title" : {
+        "en": "Beetles from the Royal Belgian Institute of Natural Sciences"
+    },
+    "description" : {
+        "en": "Photographs of beetles from the collections of the Royal Belgian Institute of Natural Sciences."
+    },
+    "identifier" : [ "doi:10.5281/zenodo.22081301" ],
+    "landingPage" : [ "https://www.europeana.eu/search?query=edm_datasetName%3A11625_%2A" ],
+    "publisher" : "http://data.europeana.eu/organization/1609",
+    "creator": [
+        {
+            "@type": "Agent",
+            "name": { 
+                "it": "Maria Teresa Natale"
+            }
+        },
+        {
+            "@type": "Agent",
+            "name": {
+                "en": "Marco Scarbaci"
+            }
+        }
+    ],
+    "qualifiedAttribution": [
+        {
+            "@type": "Attribution",
+            "hadRole": "ctb",
+            "agent": {
+                "@type": "Agent",
+                "name": {
+                    "en": "John Doe"
+                }
+            }
+        }
+    ],
+    "theme": [        
+        "http://data.europeana.eu/concept/1683"
+    ],
+    "keyword": {
+        "en": "Photography" 
+    },
+    "temporalCoverage": [
+        {
+            "@type": "PeriodOfTime",
+            "startDate": "2024-01-01",
+            "endDate": "2026-01-01"
+        }
+    ],
+    "spatialCoverage": [
+        {
+            "@id": "http://www.wikidata.org/entity/Q727",
+            "@type": "Location",
+            "prefLabel": {
+                "en": "Amsterdam"
+            },
+            "centroid": "POINT(4.883333 52.366667)"
+        }
+    ],
+    "contentCategory" : [ "Image", "Metadata" ],
+    "language": [ "ENG", "FRA" ],
+    "accessRights": "PUBLIC",
+    "provenance": [
+        {
+            "@type" : "ProvenanceStatement",
+            "label": {
+                "en": "Automated induction loop measurements validated by the Municipal Traffic Department."
+            }
+        }
+    ],
+    "documentation": [
+        {
+            "@id": "https://zenodo.org/records/22081301",
+            "@type": "Document",
+            "label": {
+                "en": "Paper about the dataset"
+            }
+        }
+    ],
+    "wasGeneratedBy": [
+        {
+            "@type": "Activity",
+            "description": {
+                "@type": "Document",
+                "format": "MARKDOWN",
+                "value": {
+                    "en": "Section 5 provides a comprehensive overview of the data collection process, detailing the curation rationale behind the dataset, the source data—including its initial collection, original producers, and digitisation pipeline—the preprocessing and cleaning methods applied, and the annotation framework, which covers the annotation process, annotator demographics, and crowd labour conditions."
+                }
+            }
+        }
+    ],
+    "accrualPeriodicity": "NEVER",
+    "sourceDataset": [
+        "http://data.europeana.eu/dataset/12345"
+    ],
+    "scopeNote": {
+        "@type": "Document",
+        "format": "MARKDOWN",
+        "value": {
+            "en": "## Ethical Considerations"
+        }
+    },
+    "isReferencedBy": [
+        {
+            "@id": "https://datasetcatalog.nlm.nih.gov/dataset?q=0003260356",
+            "@type": "Resource",
+            "label": {
+                "en": "Dataset at the National Library of Medicine"
+            }
+        }
+    ],
+    "distribution" : [
+        {
+            "@id": "_:xml",
+            "@type" : "Distribution",
+            "modificationDate" : "2026-06-20T00:00:00Z",
+            "title" : {
+                "en": "RDF/XML Distribution"
+            },
+            "description" : {
+                "en": "A ZIP archive containing a RDF/XML file for each metadata record in the dataset"
+            },
+            "documentation": {
+                "@type": "Document",
+                "format": "MARKDOWN",
+                "value": {
+                    "en": "An overview of the dataset’s composition, outlining its descriptive statistics and structural organization. This encompasses a breakdown of individual data instances, defined data fields, predefined data splits, and a text-only summary of compliance with relevant standards."
+                }
+            },
+            "contentCategory" : [ "Metadata" ],
+            "language": [ "FRA" ],
+            "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "rights": [
+                {
+                    "@type" : "RightsStatement",
+                    "label": {
+                        "en": "Provide additional information related to the rights and licences for the current data distribution, which are not captured by the licence indicated above. For example if the licence of the dataset is Creative Commons’ CC BY, you can indicate here how to properly attribute the dataset when reusing it"
+                    }
+                }
+            ],
+            "conformsTo": {
+                "@id": "https://www.europeana.eu/schemas/edm/EDM.xsd",
+                "@type": "Standard",
+                "title": {
+                  "en": "EDM schema"
+                }
+            },
+            "format": {
+                "@id": "RDF_XML",
+                "@type": "MediaTypeOrExtent",
+                "prefLabel": {
+                    "en": "RDF XML",
+                    "fr": "RDF XML"
+                }
+            },
+            "mediaType" : "application/rdf+xml",
+            "packagingFormat" : "application/zip",
+            "compressionFormat" : "application/zip",
+            "byteSize" : 7707570,
+            "checksum": {
+                "@type": "Checksum",
+                "algorithm": "spdx:checksumAlgorithm_md5",
+                "checksumValue": "78b75b17280980f507f6229a35caa548"
+            },
+            "downloadUrl": "https://dataset.europeana.eu/dataset/11625?format=xml"
+        },
+        {
+            "@id": "_:ttl",
+            "@type" : "Distribution",
+            "modificationDate" : "2026-06-20T17:54:13.214Z",
+            "title" : { 
+                "en": "Turtle ZIP distribution"
+            },
+            "description" : {
+                "en": "A ZIP archive containing a Turtle file for each metadata record in the dataset"
+            },
+            "mediaType" : "text/turtle",
+            "packagingFormat" : "application/zip",
+            "compressionFormat" : "application/zip",
+            "byteSize" : 7825717,
+            "checksum": {
+                "@type": "Checksum",
+                "algorithm": "spdx:checksumAlgorithm_md5",
+                "checksumValue": "78b75b17280980f507f6229a35caa548"
+            },
+            "downloadUrl": "https://dataset.europeana.eu/dataset/11625?format=ttl"
+        }
+    ]
+}
