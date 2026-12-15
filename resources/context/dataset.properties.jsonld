@@ -137,7 +137,8 @@
                 "@id": "dcat:hadRole",
                 "@type": "@vocab",
                 "@context": {
-                    "@vocab": "http://id.loc.gov/vocabulary/relators/"
+                    "@base": "http://id.loc.gov/vocabulary/relators/",
+                    "@vocab": ""
                 }
             }
         }
