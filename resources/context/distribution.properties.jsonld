@@ -111,6 +111,7 @@
             }
         }
     },
+    "Concept": "skos:Concept",
     "Document": {
         "@id": "foaf:Document",
         "@context": {
