@@ -14,10 +14,45 @@
         "@id": "dct:description",
         "@container": "@language"
     },
-    "documentation": {
-        "@id": "foaf:page",
+    "identifier": {
+        "@id": "dct:identifier",
+        "@container": "@set"
+    },
+    "landingPage": {
+        "@id": "dcat:landingPage",
         "@type": "@id",
         "@container": "@set"
+    },
+    "publisher": {
+        "@id": "dct:publisher",
+        "@type": "@id"
+    },
+    "creator": {
+        "@id": "dct:creator",
+        "@type": "@id",
+        "@container": "@set"
+    },
+    "qualifiedAttribution": {
+        "@id": "prov:qualifiedAttribution",
+        "@type": "@id",
+        "@container": "@set"
+    },
+    "theme": {
+        "@id": "dcat:theme",
+        "@type": "@id",
+        "@container": "@set"
+    },
+    "keyword": {
+        "@id": "dcat:keyword",
+        "@container": "@language"
+    },
+    "temporalCoverage": {
+        "@id": "dct:temporal",
+        "@type": "@id"
+    },
+    "spatialCoverage": {
+        "@id": "dct:spatial",
+        "@type": "@id"
     },
     "contentCategory": {
         "@id": "edm:type",
@@ -32,68 +67,159 @@
             "@vocab": ""
         }
     },
-    "license": {
-        "@id": "dct:license",
-        "@type": "@id"
+    "accessRights": {
+        "@id": "http://purl.org/dc/terms/accessRights",
+        "@type": "@vocab",
+        "@context": {
+            "@base": "http://publications.europa.eu/resource/authority/access-right/",
+            "@vocab": ""
+        }
     },
-    "rights": {
+    "provenance": {
+        "@id": "dct:provenance",
+        "@type": "@id",
+        "@container": "@set"
+    },
+    "documentation": {
+        "@id": "foaf:page",
+        "@type": "@id",
+        "@container": "@set"
+    },
+    "wasGeneratedBy": {
         "@container": "@set",
-        "@id": "http://purl.org/dc/terms/rights",
+        "@id": "prov:wasGeneratedBy",
         "@type": "@id"
     },
-    "accessUrl": {
-        "@container": "@set",
-        "@id": "http://www.w3.org/ns/dcat#accessURL",
-        "@type": "@id"
-    },
-    "downloadUrl": {
-        "@container": "@set",
-        "@id": "http://www.w3.org/ns/dcat#downloadURL",
-        "@type": "@id"
-    },
-    "conformsTo": {
-        "@id": "dct:conformsTo",
-        "@type": "@id"
-    },
-    "format": {
-        "@id": "dct:format",
+    "accrualPeriodicity": {
+        "@id": "dct:accrualPeriodicity",
         "@type": "@vocab",
         "@context": {
-            "@base": "http://publications.europa.eu/resource/authority/file-type/",
+            "@base": "http://publications.europa.eu/resource/authority/frequency/",
             "@vocab": ""
         }
     },
-    "mediaType": {
-        "@id": "dcat:mediaType",
-        "@type": "@vocab",
-        "@context": {
-            "@base": "https://www.iana.org/assignments/media-types/",
-            "@vocab": ""
-        }
+    "sourceDataset": {
+        "@id": "dct:source",
+        "@type": "@id",
+        "@container": "@set"
     },
-    "packagingFormat": {
-        "@id": "dcat:packageFormat",
-        "@type": "@vocab",
-        "@context": {
-            "@base": "https://www.iana.org/assignments/media-types/",
-            "@vocab": ""
-        }
-    },
-    "compressionFormat": {
-        "@id": "dcat:compressFormat",
-        "@type": "@vocab",
-        "@context": {
-            "@base": "https://www.iana.org/assignments/media-types/",
-            "@vocab": ""
-        }
-    },
-    "byteSize": {
-        "@id": "dcat:byteSize",
-        "@type": "xsd:nonNegativeInteger"
-    },
-    "checksum": {
-        "@id": "spdx:checksum",
+    "scopeNote": {
+        "@id": "skos:scopeNote",
         "@type": "@id"
+    },
+    "isReferencedBy": {
+        "@id": "dct:isReferencedBy",
+        "@type": "@id",
+        "@container": "@set"
+    },
+    "Activity": {
+        "@id": "prov:Activity",
+        "@context": {
+            "description": {
+                "@id": "dct:description",
+                "@type": "@id"
+            }
+        }
+    },
+    "Attribution": {
+        "@id": "prov:Attribution",
+        "@context": {
+            "agent": {
+                "@id": "prov:agent",
+                "@type": "@id"
+            },
+            "hadRole": {
+                "@id": "dcat:hadRole",
+                "@type": "@vocab",
+                "@context": {
+                    "@vocab": "http://id.loc.gov/vocabulary/relators/"
+                }
+            }
+        }
+    },
+    "Agent": {
+        "@id": "foaf:Agent",
+        "@context": {
+            "name": {
+                "@id": "foaf:name",
+                "@container": "@language"
+            },
+            "type": {
+                "@id": "dct:type",
+                "@type": "@id"
+            }
+        }
+    },
+    "Concept": "skos:Concept",
+    "Document": {
+        "@id": "foaf:Document",
+        "@context": {
+            "label": {
+                "@id": "rdfs:label",
+                "@container": "@language"
+            },
+            "format": {
+                "@id": "dct:format",
+                "@type": "@vocab",
+                "@context": {
+                    "@base": "http://publications.europa.eu/resource/authority/file-type/",
+                    "@vocab": ""
+                }
+            },
+            "value": {
+                "@id": "rdfs:value",
+                "@container": "@language"
+            }
+        }
+    },
+    "Location": {
+        "@id": "dct:Location",
+        "@context": {
+            "prefLabel": {
+                "@id": "skos:prefLabel",
+                "@container": "@language"
+            },
+            "bbox": {
+                "@id": "dcat:bbox"
+            },
+            "centroid": {
+                "@id": "dcat:centroid",
+                "@type": "geo:wktLiteral"
+            },
+            "geometry": {
+                "@id": "http://www.w3.org/ns/locn#geometry",
+                "@type": "@id"
+            }
+        }
+    },
+    "PeriodOfTime": {
+        "@id": "dct:PeriodOfTime",
+        "@context": {
+            "endDate": {
+                "@id": "dcat:endDate"
+            },
+            "startDate": {
+                "@id": "dcat:startDate"
+            }
+        }
+    },
+    "ProvenanceStatement": {
+        "@id": "dct:ProvenanceStatement",
+        "@context": {
+            "label": {
+                "@id": "rdfs:label",
+                "@container": "@language"
+            }
+        }
+    },
+    "Resource": {
+        "@id": "rdfs:Resource",
+        "@context": {
+            "label": {
+                "@id": "rdfs:label",
+                "@container": "@language"
+            }
+        }
     }
   }
 }
