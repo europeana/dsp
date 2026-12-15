@@ -5,6 +5,7 @@
     "dcat": "http://www.w3.org/ns/dcat#",
     "dct": "http://purl.org/dc/terms/",
     "spdx": "http://spdx.org/rdf/terms#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
 
     "title": {
         "@id": "dct:title",
@@ -94,6 +95,78 @@
     "checksum": {
         "@id": "spdx:checksum",
         "@type": "@id"
+    },
+    "Checksum": {
+        "@id": "http://spdx.org/rdf/terms#Checksum",
+        "@context": {
+            "algorithm": {
+                "@id": "spdx:algorithm",
+                "@type": "@id"
+            },
+            "checksumValue": {
+                "@id": "spdx:checksumValue",
+                "@type": "xsd:hexBinary"
+            }
+        }
+    },
+    "Document": {
+        "@id": "foaf:Document",
+        "@context": {
+            "label": {
+                "@id": "rdfs:label",
+                "@container": "@language"
+            },
+            "format": {
+                "@id": "dct:format",
+                "@type": "@vocab",
+                "@context": {
+                    "@base": "http://publications.europa.eu/resource/authority/file-type/",
+                    "@vocab": ""
+                }
+            },
+            "value": {
+                "@id": "rdfs:value",
+                "@container": "@language"
+            }
+        }
+    },
+    "MediaType": {
+        "@id": "dct:MediaType",
+        "@context": {
+            "prefLabel": {
+                "@id": "skos:prefLabel",
+                "@container": "@language"
+            },
+            "notation": "skos:notation"
+        }
+    },
+    "MediaTypeOrExtent": {
+        "@id": "dct:MediaTypeOrExtent",
+        "@context": {
+            "prefLabel": {
+                "@id": "skos:prefLabel",
+                "@container": "@language"
+            },
+            "notation": "skos:notation"
+        }
+    },
+    "RightsStatement": {
+        "@id": "dct:RightsStatement",
+        "@context": {
+            "label": {
+                "@id": "rdfs:label",
+                "@container": "@language"
+            }
+        }
+    },
+    "Standard": {
+        "@id": "dct:Standard",
+        "@context": {
+            "title": {
+                "@id": "dct:title",
+                "@container": "@language"
+            }
+        }
     }
   }
 }
