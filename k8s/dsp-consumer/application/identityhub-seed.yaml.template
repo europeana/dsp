@@ -72,11 +72,11 @@ spec:
               - name: KC_HOST
                 value: "${EU_KC_HOST}"
               - name: PROVISIONER_CLIENT_ID
-                value: "provisioner"
+                value: "${EU_KC_PROVISIONER_CLIENT_ID}"
               - name: PROVISIONER_CLIENT_SECRET
                 value: "${EU_KC_PROVISIONER_CLIENT_SECRET}"
               - name: ADMIN_CLIENT_ID
-                value: "admin"
+                value: "${EU_KC_ADMIN_CLIENT_ID}"
               - name: ADMIN_CLIENT_SECRET
                 value: "${EU_KC_ADMIN_CLIENT_SECRET}"
               - name: IH_URL
@@ -86,7 +86,7 @@ spec:
               - name: PARTICIPANT_ID
                 value: "consumer-participant"
               - name: ISSUER_CLIENT_ID
-                value: "issuer"
+                value: "${EU_KC_ISSUER_CLIENT_ID}"
               - name: ISSUER_CLIENT_SECRET
                 value: "${EU_KC_ISSUER_CLIENT_SECRET}"
               - name: ISSUER_ADMIN_URL
