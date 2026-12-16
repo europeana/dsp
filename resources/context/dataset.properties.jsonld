@@ -98,9 +98,11 @@
     },
     "accrualPeriodicity": {
         "@id": "dct:accrualPeriodicity",
-        "@type": "@id",
+        "@type": "@vocab",
         "@context": {
-            "@base": "http://publications.europa.eu/resource/authority/frequency/"
+            "@propagate": false,
+            "@base": "http://publications.europa.eu/resource/authority/frequency/",
+            "@vocab": ""
         }
     },
     "sourceDataset": {
