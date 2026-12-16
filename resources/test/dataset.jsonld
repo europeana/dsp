@@ -12,7 +12,13 @@
     },
     "identifier" : [ "doi:10.5281/zenodo.22081301" ],
     "landingPage" : [ "https://www.europeana.eu/search?query=edm_datasetName%3A11625_%2A" ],
-    "publisher" : "http://data.europeana.eu/organization/1609",
+    "publisher" : {
+        "@id": "http://data.europeana.eu/organization/1609",
+        "@type": "Agent",
+        "name": {
+            "en": "OpenUp!"
+        }
+    },
     "creator": [
         {
             "@type": "Agent",
