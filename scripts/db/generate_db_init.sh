@@ -43,6 +43,7 @@ envsubst '${ENVIRONMENT} ${CONSUMER_DB_IH_USER} ${CONSUMER_DB_IH_USER_PASS} ' < 
 envsubst '${ENVIRONMENT} ${PROVIDER_DB_CP_USER} ${PROVIDER_DB_CP_USER_PASS} ${PROVIDER_DB_DP_USER} ${PROVIDER_DB_DP_USER_PASS}' < "./init/provider-db-init.sql.template" > "./init-${ENVIRONMENT}/provider-db-init.sql"
 envsubst '${ENVIRONMENT} ${PROVIDER_DB_IH_USER} ${PROVIDER_DB_IH_USER_PASS} ' < "./init/provider-ih-db-init.sql.template" > "./init-${ENVIRONMENT}/provider-ih-db-init.sql"
 
+envsubst '${ENVIRONMENT} ${ISSUER_DB_USER} ${ISSUER_DB_USER_PASS} ' < "./init/issuer-db-init.sql.template" > "./init-${ENVIRONMENT}/issuer-db-init.sql"
 
 
 echo "Generated init-${ENVIRONMENT} successfully."
