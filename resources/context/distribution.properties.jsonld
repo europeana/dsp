@@ -111,7 +111,15 @@
             }
         }
     },
-    "Concept": "skos:Concept",
+    "Concept": {
+        "@id": "skos:Concept",
+        "@context": {
+            "prefLabel": {
+                "@id": "skos:prefLabel",
+                "@container": "@language"
+            }
+        }
+    },
     "Document": {
         "@id": "foaf:Document",
         "@context": {
@@ -129,6 +137,15 @@
             },
             "value": {
                 "@id": "rdfs:value",
+                "@container": "@language"
+            }
+        }
+    },
+    "LinguisticSystem": {
+        "@id": "dct:LinguisticSystem",
+        "@context": {
+            "prefLabel": {
+                "@id": "skos:prefLabel",
                 "@container": "@language"
             }
         }
