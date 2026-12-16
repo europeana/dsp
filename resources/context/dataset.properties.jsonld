@@ -5,6 +5,7 @@
     "edm": "http://www.europeana.eu/schemas/edm/",
     "foaf": "http://xmlns.com/foaf/0.1/",
     "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
     "prov": "http://www.w3.org/ns/prov#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "skos": "http://www.w3.org/2004/02/skos/core#",
@@ -210,7 +211,7 @@
                 "@type": "geo:wktLiteral"
             },
             "geometry": {
-                "@id": "http://www.w3.org/ns/locn#geometry",
+                "@id": "locn:geometry",
                 "@type": "@id"
             }
         }
