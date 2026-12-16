@@ -129,10 +129,82 @@
     "contentCategory" : [ "Image", "Metadata" ],
     "language": [ 
         {
-            "ENG"
+            "@id": "ENG",
+            "@type": "Concept",
+            "prefLabel": {
+                "de": "Englisch",
+                "pt": "inglês",
+                "sh": "engleski",
+                "lt": "anglų kalba",
+                "no": "engelsk",
+                "lv": "angļu valoda",
+                "nl": "Engels",
+                "pl": "angielski",
+                "mt": "Ingliż",
+                "fr": "anglais",
+                "ru": "английский",
+                "es": "inglés",
+                "ga": "Béarla",
+                "hr": "engleski",
+                "sk": "angličtina",
+                "da": "engelsk",
+                "ro": "engleză",
+                "et": "inglise keel",
+                "cs": "angličtina",
+                "uk": "англійська мова",
+                "sr": "енглески",
+                "hu": "angol",
+                "sv": "engelska",
+                "hsb": "jendźelšćina",
+                "bg": "английски",
+                "tr": "ıngilizce",
+                "fi": "englanti",
+                "en": "English",
+                "is": "enska",
+                "el": "αγγλικά",
+                "it": "inglese",
+                "sl": "angleščina",
+                "mk": "англиски"
+            }
         }, 
         {
-            "FRA"
+            "@id": "FRA",
+            "@type": "Concept",
+            "prefLabel": {
+                "cs": "francouzština",
+                "ga": "Fraincis",
+                "sh": "francuski",
+                "ro": "franceză",
+                "de": "Französisch",
+                "sl": "francoščina",
+                "mk": "француски",
+                "lt": "prancūzų kalba",
+                "is": "franska",
+                "fr": "français",
+                "en": "French",
+                "sk": "francúzština",
+                "no": "fransk",
+                "it": "francese",
+                "pl": "francuski",
+                "pt": "francês",
+                "ru": "французский",
+                "bg": "френски",
+                "hsb": "francošćina",
+                "da": "fransk",
+                "fi": "ranska",
+                "mt": "Franċiż",
+                "hu": "francia",
+                "uk": "французька мова",
+                "tr": "fransızca",
+                "el": "γαλλικά",
+                "hr": "francuski",
+                "et": "prantsuse keel",
+                "sv": "franska",
+                "nl": "Frans",
+                "sr": "француски",
+                "es": "francés",
+                "lv": "franču valoda"
+            }
         }
     ],
     "accessRights": "PUBLIC",
@@ -242,7 +314,47 @@
                 }
             },
             "contentCategory" : [ "Metadata" ],
-            "language": [ "FRA" ],
+            "language": [
+                {
+                    "@id": "FRA",
+                    "@type": "Concept",
+                    "prefLabel": {
+                        "cs": "francouzština",
+                        "ga": "Fraincis",
+                        "sh": "francuski",
+                        "ro": "franceză",
+                        "de": "Französisch",
+                        "sl": "francoščina",
+                        "mk": "француски",
+                        "lt": "prancūzų kalba",
+                        "is": "franska",
+                        "fr": "français",
+                        "en": "French",
+                        "sk": "francúzština",
+                        "no": "fransk",
+                        "it": "francese",
+                        "pl": "francuski",
+                        "pt": "francês",
+                        "ru": "французский",
+                        "bg": "френски",
+                        "hsb": "francošćina",
+                        "da": "fransk",
+                        "fi": "ranska",
+                        "mt": "Franċiż",
+                        "hu": "francia",
+                        "uk": "французька мова",
+                        "tr": "fransızca",
+                        "el": "γαλλικά",
+                        "hr": "francuski",
+                        "et": "prantsuse keel",
+                        "sv": "franska",
+                        "nl": "Frans",
+                        "sr": "француски",
+                        "es": "francés",
+                        "lv": "franču valoda"
+                    }
+                }                
+            ],
             "license": "https://creativecommons.org/publicdomain/zero/1.0/",
             "rights": [
                 {
@@ -259,14 +371,7 @@
                   "en": "EDM schema"
                 }
             },
-            "format": {
-                "@id": "RDF_XML",
-                "@type": "MediaTypeOrExtent",
-                "prefLabel": {
-                    "en": "RDF XML",
-                    "fr": "RDF XML"
-                }
-            },
+            "format": "RDF_XML",
             "mediaType" : "application/rdf+xml",
             "packagingFormat" : "application/zip",
             "compressionFormat" : "application/zip",
@@ -288,6 +393,7 @@
             "description" : {
                 "en": "A ZIP archive containing a Turtle file for each metadata record in the dataset"
             },
+            "format": "TTL",
             "mediaType" : "text/turtle",
             "packagingFormat" : "application/zip",
             "compressionFormat" : "application/zip",
