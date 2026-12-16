@@ -18,7 +18,8 @@ GRANT ALL PRIVILEGES ON DATABASE providervault_${ENVIRONMENT} TO  ${PROVIDER_DB_
 \c providervault_${ENVIRONMENT}
 GRANT ALL ON SCHEMA public TO  ${PROVIDER_DB_IH_USER};
 
-\c providervault_${ENVIRONMENT} ${PROVIDER_DB_IH_USER}
+--\c providervault_${ENVIRONMENT} ${PROVIDER_DB_IH_USER}
+\c "host=$PG_DB_HOST port=$PG_DB_PORT dbname=providervault_${ENVIRONMENT} user=${PROVIDER_DB_IH_USER} password=${PROVIDER_DB_IH_USER_PASS} sslmode=prefer
 
 
 -- vault storage backend

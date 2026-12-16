@@ -4,9 +4,8 @@ set -euo pipefail
 #set the following environment variables for generting the complete DB initialization sql
 #export ENVIRONMENT=
 
-#KC DB
-#export KC_DB_USER=
-#export KC_DB_USER_PASS=
+#export PG_DB_HOST= 
+#export PG_DB_PORT=
 
 #ISSUER DB
 #export ISSUER_DB_USER=

@@ -16,6 +16,8 @@ GRANT ALL PRIVILEGES ON DATABASE issuervault_${ENVIRONMENT} TO ${ISSUER_DB_USER}
 \c issuervault_${ENVIRONMENT}
 GRANT ALL ON SCHEMA public TO ${ISSUER_DB_USER};
 
+ \c "host=$PG_DB_HOST port=$PG_DB_PORT dbname=issuervault_${ENVIRONMENT} user=${ISSUER_DB_USER} password=${ISSUER_DB_USER_PASS} sslmode=prefer
+
 -- create vault tables manually
 -- vault storage backend
 CREATE TABLE vault_kv_store (
