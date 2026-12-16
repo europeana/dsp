@@ -33,8 +33,9 @@ mkdir -p ./init-${ENVIRONMENT}
 
 
 # 2. Replace ONLY the specified variables and write to the output file
-envsubst '${ENVIRONMENT} ${KC_DB_USER} ${KC_DB_USER_PASS}' < "./init/kc-db-init.sql.template" > "./init-${ENVIRONMENT}/kc-db-init.sql"
-envsubst '${ENVIRONMENT} ${ISSUER_DB_USER} ${KC_DB_USER_PASS}' < "./init/issuer-db-init.sql.template" > "./init-${ENVIRONMENT}/issuer-db-init.sql"
+#alreadyy switched to external keycloak
+#envsubst '${ENVIRONMENT} ${KC_DB_USER} ${KC_DB_USER_PASS}' < "./init/kc-db-init.sql.template" > "./init-${ENVIRONMENT}/kc-db-init.sql"
+#envsubst '${ENVIRONMENT} ${ISSUER_DB_USER} ${KC_DB_USER_PASS}' < "./init/issuer-db-init.sql.template" > "./init-${ENVIRONMENT}/issuer-db-init.sql"
 
 envsubst '${ENVIRONMENT} ${CONSUMER_DB_CP_USER} ${CONSUMER_DB_CP_USER_PASS} ${CONSUMER_DB_DP_USER} ${CONSUMER_DB_DP_USER_PASS}' < "./init/consumer-db-init.sql.template" > "./init-${ENVIRONMENT}/consumer-db-init.sql"
 envsubst '${ENVIRONMENT} ${CONSUMER_DB_IH_USER} ${CONSUMER_DB_IH_USER_PASS} ' < "./init/consumer-ih-db-init.sql.template" > "./init-${ENVIRONMENT}/consumer-ih-db-init.sql"
