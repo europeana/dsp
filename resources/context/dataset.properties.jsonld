@@ -100,7 +100,6 @@
         "@id": "dct:accrualPeriodicity",
         "@type": "@id",
         "@context": {
-            "@propagate": false,
             "@base": "http://publications.europa.eu/resource/authority/frequency/"
         }
     },
