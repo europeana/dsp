@@ -130,7 +130,7 @@
     "language": [ 
         {
             "@id": "ENG",
-            "@type": "Concept",
+            "@type": "LinguisticSystem",
             "prefLabel": {
                 "de": "Englisch",
                 "pt": "inglês",
@@ -169,7 +169,7 @@
         }, 
         {
             "@id": "FRA",
-            "@type": "Concept",
+            "@type": "LinguisticSystem",
             "prefLabel": {
                 "cs": "francouzština",
                 "ga": "Fraincis",
@@ -317,7 +317,7 @@
             "language": [
                 {
                     "@id": "FRA",
-                    "@type": "Concept",
+                    "@type": "LinguisticSystem",
                     "prefLabel": {
                         "cs": "francouzština",
                         "ga": "Fraincis",
