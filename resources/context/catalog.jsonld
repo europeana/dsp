@@ -1,5 +1,9 @@
 {
   "@context": {
+      "dcat": "http://www.w3.org/ns/dcat#",
+      "dct": "http://purl.org/dc/terms/",
+      "xsd": "http://www.w3.org/2001/XMLSchema#",
+    
       "Dataset": {
         "@id": "dcat:Dataset",
         "@context": {
