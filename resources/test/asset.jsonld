@@ -55,14 +55,7 @@
             }
         ],
         "spatialCoverage": [
-            {
-                "@id": "http://www.wikidata.org/entity/Q727",
-                "@type": "Location",
-                "prefLabel": {
-                    "en": "Amsterdam"
-                },
-                "centroid": "POINT(4.883333 52.366667)"
-            }
+            "http://www.wikidata.org/entity/Q727"
         ],
         "contentCategory" : [ "Image", "Metadata" ],
         "language": [ "ENG", "FRA" ],
@@ -154,14 +147,7 @@
                       "en": "EDM schema"
                     }
                 },
-                "format": {
-                    "@id": "RDF_XML",
-                    "@type": "MediaTypeOrExtent",
-                    "prefLabel": {
-                        "en": "RDF XML",
-                        "fr": "RDF XML"
-                    }
-                },
+                "format": "RDF_XML",
                 "mediaType" : "application/rdf+xml",
                 "packagingFormat" : "application/zip",
                 "compressionFormat" : "application/zip",
