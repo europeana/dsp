@@ -5,13 +5,29 @@
       "Dataset": {
         "@id": "dcat:Dataset",
         "@context": {
-          "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/dataset.properties.jsonld"
+          "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/dataset.properties.jsonld",
+          "releaseDate": {
+              "@id": "dct:issued",
+              "@type": "xsd:date"
+          },
+          "modificationDate": {
+              "@id": "dct:modified",
+              "@type": "xsd:date"
+          }
         }
       },
       "Distribution": {
         "@id": "dcat:Distribution",
         "@context": {
-          "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/distribution.properties.jsonld"
+          "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/distribution.properties.jsonld",
+          "releaseDate": {
+              "@id": "dct:issued",
+              "@type": "xsd:date"
+          },
+          "modificationDate": {
+              "@id": "dct:modified",
+              "@type": "xsd:date"
+          }
         }
       }
     }
