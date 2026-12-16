@@ -1,7 +1,5 @@
 {
-  "@context": [
-    "https://semiceu.github.io/DCAT-AP/releases/3.0.1/context/dcat-ap.jsonld",
-    {
+  "@context": {
       "Dataset": {
         "@id": "dcat:Dataset",
         "@context": {
@@ -31,5 +29,4 @@
         }
       }
     }
-  ]
 }
