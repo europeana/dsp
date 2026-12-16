@@ -39,8 +39,66 @@
             }
         }
     ],
-    "theme": [        
-        "http://data.europeana.eu/concept/1683"
+    "theme": [
+        {
+            "@id": "http://publications.europa.eu/resource/authority/data-theme/EDUC", 
+            "@type": "Concept",
+            "prefLabel": {
+                "no": "Utdanning, kultur og sport",
+                "lt": "Švietimas, kultūra ir sportas",
+                "en": "Education, culture and sport",
+                "nn": "Utdanning, kultur og sport",
+                "hr": "Obrazovanje, kultura i sport",
+                "de": "Bildung, Kultur und Sport",
+                "ga": "Oideachas, cultúr agus spórt",
+                "cs": "Vzdělávání, kultura a sport",
+                "it": "Istruzione, cultura e sport",
+                "pl": "Edukacja, kultura i sport",
+                "et": "Haridus, kultuur ja sport",
+                "sl": "Izobraževanje, kultura in šport",
+                "el": "Παιδεία, πολιτιστικά θέματα και αθλητισμός",
+                "ro": "Educaţie, cultură şi sport",
+                "nl": "Onderwijs, cultuur en sport",
+                "bg": "Образование, култура и спорт",
+                "lv": "Izglītība, kultūra un sports",
+                "hu": "Oktatás, kultúra és sport",
+                "mt": "Edukazzjoni, kultura u sport",
+                "fi": "Koulutus, kulttuuri ja urheilu",
+                "fr": "Éducation, culture et sport",
+                "es": "Educación, cultura y deportes",
+                "da": "Uddannelse, kultur og sport",
+                "nb": "Utdanning, kultur og sport",
+                "sv": "Utbildning, kultur och sport",
+                "sk": "Vzdelávanie, kultúra a šport",
+                "pt": "Educação, cultura e desporto"
+            }
+        },
+        {
+            "@id": "http://data.europeana.eu/concept/1683", 
+            "@type": "Concept",
+            "prefLabel": {
+                "de": "Genre der Fotografie",
+                "ru": "Жанр фотографии",
+                "sv": "Fotografigenre",
+                "fi": "Valokuvaustyyli",
+                "pt": "Género fotográfico",
+                "el": "Είδος φωτογραφίας",
+                "en": "Photography genre",
+                "it": "Genere fotografico",
+                "fr": "Genre photographique",
+                "hu": "Fotográfia jellege",
+                "es": "Género fotográfico",
+                "eu": "Genero fotografiko",
+                "cs": "Fotografický žánr",
+                "sl": "Fotografska zvrst",
+                "ga": "Seánra grianghrafadóireachta",
+                "pl": "Gatunek fotograficzny",
+                "ro": "Gen fotografic",
+                "da": "Fotografisk genre",
+                "nl": "Fotografiegenre",
+                "ca": "Gènere fotogràfic" 
+            }
+        }
     ],
     "keyword": {
         "en": "Photography" 
