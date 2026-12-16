@@ -40,7 +40,8 @@
                 }
             }
         ],
-        "theme": [        
+        "theme": [
+            "http://publications.europa.eu/resource/authority/data-theme/EDUC",
             "http://data.europeana.eu/concept/1683"
         ],
         "keyword": {
