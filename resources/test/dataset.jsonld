@@ -127,7 +127,14 @@
         }
     ],
     "contentCategory" : [ "Image", "Metadata" ],
-    "language": [ "ENG", "FRA" ],
+    "language": [ 
+        {
+            "ENG"
+        }, 
+        {
+            "FRA"
+        }
+    ],
     "accessRights": "PUBLIC",
     "provenance": [
         {
@@ -158,9 +165,47 @@
             }
         }
     ],
-    "accrualPeriodicity": "NEVER",
+    "accrualPeriodicity": {
+        "@id": "NEVER",
+        "@type": "Concept",
+        "prefLabel": {
+            "hu": "soha",
+            "da": "aldrig",
+            "bg": "никога",
+            "lt": "niekada",
+            "pl": "nigdy",
+            "cs": "nikdy",
+            "nl": "nooit",
+            "nn": "aldri",
+            "fi": "ei koskaan",
+            "et": "mitte kunagi",
+            "es": "nunca",
+            "hr": "nikada",
+            "de": "niemals",
+            "it": "mai",
+            "sv": "aldrig",
+            "sk": "nikdy",
+            "ro": "niciodată",
+            "fr": "jamais",
+            "no": "aldri",
+            "nb": "aldri",
+            "pt": "nunca",
+            "ga": "riamh",
+            "el": "ποτέ",
+            "mt": "qatt",
+            "lv": "nekad",
+            "sl": "nikoli",
+            "en": "never"
+        }
+    },
     "sourceDataset": [
-        "http://data.europeana.eu/dataset/12345"
+        {
+            "@id": "http://data.europeana.eu/dataset/12345",
+            "@type": "Dataset",
+            "title": {
+                "en": "Another dataset"
+            }
+        }
     ],
     "scopeNote": {
         "@type": "Document",
