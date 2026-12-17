@@ -225,8 +225,8 @@
     "ProvenanceStatement": {
         "@id": "dct:ProvenanceStatement",
         "@context": {
-            "label": {
-                "@id": "rdfs:label",
+            "description": {
+                "@id": "dct:description",
                 "@container": "@language"
             }
         }
