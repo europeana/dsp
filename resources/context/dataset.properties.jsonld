@@ -66,19 +66,17 @@
     },
     "language": {
         "@id": "dct:language",
-        "@type": "@vocab",
+        "@type": "@id",
         "@container": "@set",
         "@context": {
-            "@base": "http://publications.europa.eu/resource/authority/language/",
-            "@vocab": ""
+            "@base": "http://publications.europa.eu/resource/authority/language/"
         }
     },
     "accessRights": {
         "@id": "http://purl.org/dc/terms/accessRights",
-        "@type": "@vocab",
+        "@type": "@id",
         "@context": {
-            "@base": "http://publications.europa.eu/resource/authority/access-right/",
-            "@vocab": ""
+            "@base": "http://publications.europa.eu/resource/authority/access-right/"
         }
     },
     "provenance": {
@@ -135,10 +133,9 @@
             },
             "hadRole": {
                 "@id": "dcat:hadRole",
-                "@type": "@vocab",
+                "@type": "@id",
                 "@context": {
-                    "@base": "http://id.loc.gov/vocabulary/relators/",
-                    "@vocab": ""
+                    "@base": "http://id.loc.gov/vocabulary/relators/"
                 }
             }
         }
@@ -174,10 +171,9 @@
             },
             "format": {
                 "@id": "dct:format",
-                "@type": "@vocab",
+                "@type": "@id",
                 "@context": {
-                    "@base": "http://publications.europa.eu/resource/authority/file-type/",
-                    "@vocab": ""
+                    "@base": "http://publications.europa.eu/resource/authority/file-type/"
                 }
             },
             "value": {
