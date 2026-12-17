@@ -2,14 +2,18 @@ package eu.europeana.dsp.connector.controlplane.catalog.spi.dereference.impl;
 
 import eu.europeana.dsp.connector.controlplane.catalog.spi.definitions.EuropeanaAsset;
 import eu.europeana.dsp.connector.controlplane.catalog.spi.dereference.Dereferencer;
-import eu.europeana.dsp.connector.controlplane.catalog.spi.exception.DereferencingException;
 import eu.europeana.dsp.controlplane.store.sql.assetindex.EuropeanaSqlAssetIndex;
 import org.apache.jena.vocabulary.DCTerms;
 
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-
+/***
+ * Internal dereferencer for Europeana assets.
+ *
+ * @author Srishti Singh
+ * @since 2026-12-15
+ */
 public class InternalAssetDereferencer implements Dereferencer<Map<String, Object>> {
 
     private final EuropeanaSqlAssetIndex europeanaSqlAssetIndex;
@@ -19,7 +23,7 @@ public class InternalAssetDereferencer implements Dereferencer<Map<String, Objec
     }
 
     @Override
-    public Map<String, Object> dereferenceById(String id) throws DereferencingException {
+    public Map<String, Object> dereferenceById(String id) throws Exception {
         EuropeanaAsset asset = europeanaSqlAssetIndex.findEuropeanaAssetById(normalizeSourceDatasetId(id));
         Map<String, Object> filtered = new LinkedHashMap<>();
         Map<String, Object> properties = asset.getAsset().getProperties();
