@@ -215,10 +215,12 @@
         "@id": "dct:PeriodOfTime",
         "@context": {
             "endDate": {
-                "@id": "dcat:endDate"
+                "@id": "dcat:endDate",
+                "@type": "xsd:date"
             },
             "startDate": {
-                "@id": "dcat:startDate"
+                "@id": "dcat:startDate",
+                "@type": "xsd:date"
             }
         }
     },
