@@ -59,7 +59,7 @@ spec:
               
               # Wait for Keycloak
               echo "Waiting for Keycloak to be ready..."
-              until wget -q --spider "${KC_HOST}/auth/realms/mvd/.well-known/openid-configuration" > /dev/null 2>&1; do
+              until wget -q --spider "${KC_HOST}/auth/realms/${EU_KC_REALM}/.well-known/openid-configuration" > /dev/null 2>&1; do
                 echo "Keycloak not ready yet, retrying in 2 seconds..."
                 sleep 2
               done
@@ -102,7 +102,7 @@ spec:
               echo "Step 1: Create Consumer Holder in IssuerService"
               echo "================================================"
 
-              ISSUER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/mvd/protocol/openid-connect/token" \
+              ISSUER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token" \
                 -H "Content-Type: application/x-www-form-urlencoded" \
                 -d "grant_type=client_credentials" \
                 -d "client_id=${ISSUER_CLIENT_ID}" \
@@ -140,7 +140,7 @@ spec:
               echo "Step 2: Create Consumer Participant Context in IdentityHub"
               echo "================================================"
               
-              PROVISIONER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/mvd/protocol/openid-connect/token" \
+              PROVISIONER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token" \
                   -H "Content-Type: application/x-www-form-urlencoded" \
                   -d "grant_type=client_credentials" \
                   -d "client_id=${PROVISIONER_CLIENT_ID}" \
@@ -208,7 +208,7 @@ spec:
                        
               
               
-              ADMIN_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/mvd/protocol/openid-connect/token" \
+              ADMIN_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token" \
                   -H "Content-Type: application/x-www-form-urlencoded" \
                   -d "grant_type=client_credentials" \
                   -d "client_id=${ADMIN_CLIENT_ID}" \

@@ -60,5 +60,5 @@ data:
   # to do this properly, we should probably configure the following properties on the ingress route:
   #    proxy_set_header Host $host;
   #    proxy_set_header X-Forwarded-Proto $scheme;
-  edc.iam.oauth2.issuer: "${EU_KC_HOST}/auth/realms/mvd"
-  edc.iam.oauth2.jwks.url: "${EU_KC_HOST}/auth/realms/mvd/protocol/openid-connect/certs"
+  edc.iam.oauth2.issuer: "${EU_KC_HOST}/auth/realms/${EU_KC_REALM}"
+  edc.iam.oauth2.jwks.url: "${EU_KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/certs"
