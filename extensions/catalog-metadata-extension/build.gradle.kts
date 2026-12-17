@@ -27,7 +27,10 @@ dependencies {
     api(libs.commons.lang3)
     api(libs.edc.controlplane.transform)
 
+    api(libs.apache.httpclient5)
+
     implementation(project(":extensions:europeana-dsp-common"))
     implementation(project(":extensions:sql-schema-extension"))
+    implementation("com.github.ben-manes.caffeine:caffeine:3.3.1") // for caching
 
 }

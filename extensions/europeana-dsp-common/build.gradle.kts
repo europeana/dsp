@@ -21,4 +21,7 @@ dependencies {
     api(libs.edc.spi.catalog)
     api(libs.edc.api.management.lib)
     api(libs.edc.api.dsp.config)
+
+    api(libs.jena.core)
+    api(libs.jena.arq)
 }
