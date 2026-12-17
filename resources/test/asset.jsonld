@@ -63,7 +63,7 @@
         "provenance": [
             {
                 "@type" : "ProvenanceStatement",
-                "label": {
+                "description": {
                     "en": "Automated induction loop measurements validated by the Municipal Traffic Department."
                 }
             }
@@ -135,7 +135,7 @@
                 "rights": [
                     {
                         "@type" : "RightsStatement",
-                        "label": {
+                        "description": {
                             "en": "Provide additional information related to the rights and licences for the current data distribution, which are not captured by the licence indicated above. For example if the licence of the dataset is Creative Commons’ CC BY, you can indicate here how to properly attribute the dataset when reusing it"
                         }
                     }
