@@ -62,8 +62,6 @@ spec:
         - name: seed-issuerservice
           image: curlimages/curl:8.20.0
           env:
-            - name: KC_HOST
-              value: "${EU_KC_HOST}"
             - name: ISSUER_CLIENT_ID
               value: "${EU_KC_ISSUER_CLIENT_ID}"
             - name: ISSUER_CLIENT_SECRET
@@ -86,7 +84,7 @@ spec:
               # If Issuer client does not exist create it manually using the /scripts/dsp-seeding/keycloak/issuer-client.json.template
               # 
               echo "verify issuer client"
-              KC_ISSUER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token" \
+              KC_ISSUER_TOKEN=$(curl -sf -X POST "${EU_KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token" \
                 -H "Content-Type: application/x-www-form-urlencoded" \
                 -d "grant_type=client_credentials" \
                 -d "client_id=${ISSUER_CLIENT_ID}" \
@@ -107,7 +105,7 @@ spec:
               echo "================================================"
 
               # Get provisioner token
-              PROVISIONER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token" \
+              PROVISIONER_TOKEN=$(curl -sf -X POST "${EU_KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token" \
                 -H "Content-Type: application/x-www-form-urlencoded" \
                 -d "grant_type=client_credentials" \
                 -d "client_id=${EU_KC_PROVISIONER_CLIENT_ID}" \
@@ -148,7 +146,7 @@ spec:
                       "credentials": {
                         "clientId": "'"${ISSUER_CLIENT_ID}"'",
                         "clientSecret": "'"${ISSUER_CLIENT_SECRET}"'",
-                        "tokenUrl": "${KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token"
+                        "tokenUrl": "${EU_KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token"
                       },
                       "config": {
                         "secretPath": "v1/participants",
@@ -182,7 +180,7 @@ spec:
               echo "================================================"
 
               # Get issuer token
-              ISSUER_TOKEN=$(curl -sf -X POST "${KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token" \
+              ISSUER_TOKEN=$(curl -sf -X POST "${EU_KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token" \
                 -H "Content-Type: application/x-www-form-urlencoded" \
                 -d "grant_type=client_credentials" \
                 -d "client_id=${ISSUER_CLIENT_ID}" \
