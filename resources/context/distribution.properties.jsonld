@@ -28,11 +28,10 @@
     },
     "language": {
         "@id": "dct:language",
-        "@type": "@vocab",
+        "@type": "@id",
         "@container": "@set",
         "@context": {
-            "@base": "http://publications.europa.eu/resource/authority/language/",
-            "@vocab": ""
+            "@base": "http://publications.europa.eu/resource/authority/language/"
         }
     },
     "license": {
@@ -60,34 +59,30 @@
     },
     "format": {
         "@id": "dct:format",
-        "@type": "@vocab",
+        "@type": "@id",
         "@context": {
-            "@base": "http://publications.europa.eu/resource/authority/file-type/",
-            "@vocab": ""
+            "@base": "http://publications.europa.eu/resource/authority/file-type/"
         }
     },
     "mediaType": {
         "@id": "dcat:mediaType",
-        "@type": "@vocab",
+        "@type": "@id",
         "@context": {
-            "@base": "https://www.iana.org/assignments/media-types/",
-            "@vocab": ""
+            "@base": "https://www.iana.org/assignments/media-types/"
         }
     },
     "packagingFormat": {
         "@id": "dcat:packageFormat",
-        "@type": "@vocab",
+        "@type": "@id",
         "@context": {
-            "@base": "https://www.iana.org/assignments/media-types/",
-            "@vocab": ""
+            "@base": "https://www.iana.org/assignments/media-types/"
         }
     },
     "compressionFormat": {
         "@id": "dcat:compressFormat",
-        "@type": "@vocab",
+        "@type": "@id",
         "@context": {
-            "@base": "https://www.iana.org/assignments/media-types/",
-            "@vocab": ""
+            "@base": "https://www.iana.org/assignments/media-types/"
         }
     },
     "byteSize": {
@@ -129,10 +124,9 @@
             },
             "format": {
                 "@id": "dct:format",
-                "@type": "@vocab",
+                "@type": "@id",
                 "@context": {
-                    "@base": "http://publications.europa.eu/resource/authority/file-type/",
-                    "@vocab": ""
+                    "@base": "http://publications.europa.eu/resource/authority/file-type/"
                 }
             },
             "value": {
