@@ -53,7 +53,7 @@ spec:
               
               # Wait for Keycloak to be ready
               echo "Waiting for Keycloak to be ready..."
-              until wget -q --spider ${KC_HOST}/auth/realms/${EU_KC_REALM}/.well-known/openid-configuration > /dev/null 2>&1; do
+              until wget -q --spider ${EU_KC_HOST}/auth/realms/${EU_KC_REALM}/.well-known/openid-configuration > /dev/null 2>&1; do
                 echo "Keycloak not ready yet, retrying in 2 seconds..."
                 sleep 3
               done
@@ -148,7 +148,7 @@ spec:
                       "credentials": {
                         "clientId": "'"${ISSUER_CLIENT_ID}"'",
                         "clientSecret": "'"${ISSUER_CLIENT_SECRET}"'",
-                        "tokenUrl": "${EU_KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token"
+                        "tokenUrl": "${KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/token"
                       },
                       "config": {
                         "secretPath": "v1/participants",
