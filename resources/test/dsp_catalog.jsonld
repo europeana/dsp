@@ -5,6 +5,7 @@
   ],
 
   "@id": "http://data.europeana.eu/dataset/",
+  "@type": "Catalog",
   "releaseDate": "2027-01-31"
   "modificationDate": "2027-09-01"
   "title" : {
