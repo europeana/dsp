@@ -1,5 +1,8 @@
 {
-    "@context": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.jsonld",
+    "@context": [
+        "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/dcat_ap_301.jsonld",
+        "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.jsonld"
+    ],
 
     "@id": "http://data.europeana.eu/dataset/a2a26c7a-3d9a-4459-a770-dce1da27fdd2",
     "@type" : "Dataset",
