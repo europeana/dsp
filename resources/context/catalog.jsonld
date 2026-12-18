@@ -3,11 +3,10 @@
       "dcat": "http://www.w3.org/ns/dcat#",
       "dct": "http://purl.org/dc/terms/",
       "xsd": "http://www.w3.org/2001/XMLSchema#",
-    
+        
       "Dataset": {
         "@id": "dcat:Dataset",
         "@context": {
-          "@propagate": true,
           "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/dataset.properties.jsonld",
           "releaseDate": {
               "@id": "dct:issued",
@@ -22,7 +21,6 @@
       "Distribution": {
         "@id": "dcat:Distribution",
         "@context": {
-          "@propagate": true,
           "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/distribution.properties.jsonld",
           "releaseDate": {
               "@id": "dct:issued",
