@@ -243,7 +243,7 @@
     ],
     "accrualPeriodicity": {
         "@id": "NEVER",
-        "@type": "Concept",
+        "@type": "Frequency",
         "prefLabel": {
             "hu": "soha",
             "da": "aldrig",
