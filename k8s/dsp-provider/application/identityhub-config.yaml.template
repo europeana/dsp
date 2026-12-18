@@ -25,7 +25,7 @@ data:
   web.http.path: "/api"
   web.http.identity.port: "7081"
   web.http.identity.path: "/api/identity"
-  web.http.identity.auth.key: "password"
+  web.http.identity.auth.key: "${PROV_IH_APIKEY}"
   web.http.credentials.port: "7082"
   web.http.credentials.path: "/api/credentials"
   web.http.did.port: "7083"
@@ -57,5 +57,5 @@ data:
   # to do this properly, we should probably configure the following properties on the ingress route:
   #    proxy_set_header Host $host;
   #    proxy_set_header X-Forwarded-Proto $scheme;
-  edc.iam.oauth2.issuer: "http://keycloak.dsp-common-${ENVIRONMENT}.svc.cluster.local:8080/realms/mvd"
-  edc.iam.oauth2.jwks.url: "http://keycloak.dsp-common-${ENVIRONMENT}.svc.cluster.local:8080/realms/mvd/protocol/openid-connect/certs"
+  edc.iam.oauth2.issuer: "${EU_KC_HOST}/auth/realms/${EU_KC_REALM}"
+  edc.iam.oauth2.jwks.url: "${EU_KC_HOST}/auth/realms/${EU_KC_REALM}/protocol/openid-connect/certs"

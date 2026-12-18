@@ -29,3 +29,6 @@ resources:
   - application/identityhub-config.yaml
   - application/identityhub.yaml
   - application/identityhub-seed.yaml
+
+#replaced by external postgres
+#  -base/postgres.yaml
