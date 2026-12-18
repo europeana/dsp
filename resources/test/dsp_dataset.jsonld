@@ -1,6 +1,5 @@
 {
     "@context": [
-        "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/dcat_ap_301.jsonld",
         "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.jsonld"
     ],
 
