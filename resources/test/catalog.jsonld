@@ -1,0 +1,29 @@
+{
+  "@context": [
+    "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/dcat_ap_301.jsonld",
+    "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.jsonld"
+  ],
+
+  "@id": "http://data.europeana.eu/dataset/",
+  "releaseDate": "2027-01-31"
+  "modificationDate": "2027-09-01"
+  "title" : {
+    "en": "Dataset Catalogue of the common European data space for cultural heritage"
+  },
+  "description": {
+    "en": "The Dataset Catalogue of the Common European Data Space for Cultural Heritage is a centralised discovery registry that indexes and documents digital cultural heritage datasets from museums, libraries, archives, and galleries across Europe. Aligned with European interoperability standards (DCAT-AP) and structured around specialised cultural heritage datasheets, it provides researchers, creatives, and technologists with transparent, machine-readable context—covering provenance, licensing, and ethical guidelines—to enable the responsible computational reuse of Europe's digitised cultural assets."
+  },
+  "publisher": {
+    "@id": "http://data.europeana.eu/organization/4427",
+    "@type": "Agent",
+    "name": {
+      "en": "Europeana Foundation"
+    }
+  },
+  "homepage": "https://www.europeana.eu/catalogue",
+  "license": "https://creativecommons.org/publicdomain/zero/1.0/"
+  "themes": {
+    "http://publications.europa.eu/resource/authority/data-theme",
+    "http://data.europeana.eu/scheme/entity"
+  }
+}
