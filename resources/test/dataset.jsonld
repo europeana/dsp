@@ -1,6 +1,7 @@
 {
     "@context": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.jsonld",
 
+    "@id": "http://data.europeana.eu/dataset/a2a26c7a-3d9a-4459-a770-dce1da27fdd2",
     "@type" : "Dataset",
     "releaseDate": "2026-01-15",
     "modificationDate": "2026-12-02",
@@ -297,7 +298,7 @@
     ],
     "distribution" : [
         {
-            "@id": "_:xml",
+            "@id": "http://data.europeana.eu/dataset/a2a26c7a-3d9a-4459-a770-dce1da27fdd2/2026-10-22/xml",
             "@type" : "Distribution",
             "modificationDate" : "2026-06-20T00:00:00Z",
             "title" : {
@@ -384,7 +385,7 @@
             "downloadUrl": "https://dataset.europeana.eu/dataset/11625?format=xml"
         },
         {
-            "@id": "_:ttl",
+            "@id": "http://data.europeana.eu/dataset/a2a26c7a-3d9a-4459-a770-dce1da27fdd2/2026-10-22/ttl",
             "@type" : "Distribution",
             "modificationDate" : "2026-06-20T17:54:13.214Z",
             "title" : { 
