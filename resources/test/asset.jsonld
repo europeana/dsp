@@ -114,6 +114,7 @@
         {
             "@id": "_:xml",
             "@type" : "Distribution",
+            "distributionId": "xml",
             "modificationDate" : "2026-06-20T00:00:00Z",
             "properties": {
                 "title" : {
@@ -169,6 +170,7 @@
         {
             "@id": "_:ttl",
             "@type" : "Distribution",
+            "distributionId": "ttl",
             "modificationDate" : "2026-06-20T17:54:13.214Z",
             "properties": {
                 "title" : { 
