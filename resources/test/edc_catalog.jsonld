@@ -1,6 +1,6 @@
 {
   "@context": [
-    "https://github.com/europeana/dsp/blob/new-contexts/resources/context/edc_catalog.jsonld"
+    "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/edc_catalog.jsonld"
   ],
 
   "@id": "http://data.europeana.eu/dataset/",
