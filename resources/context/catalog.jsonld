@@ -9,7 +9,7 @@
             "@id": "dcat:Catalog",
             "@context": {
                 "@propagate": true,
-                "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.properties.jsonld"
+                "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.properties.jsonld",
                 "releaseDate": {
                     "@id": "dct:issued",
                     "@type": "xsd:date"
