@@ -1,0 +1,29 @@
+{
+    "@context": {
+  
+        "@vocab": "https://w3id.org/edc/v0.0.1/ns/",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        "edc": "https://w3id.org/edc/v0.0.1/ns/",
+        "dct": "http://purl.org/dc/terms/",
+    
+        "Catalog": {
+            "@id": "edc:Catalog",
+            "@context": {
+                "releaseDate": {
+                    "@id": "dct:issued",
+                    "@type": "xsd:date"
+                },
+                "modificationDate": {
+                    "@id": "dct:modified",
+                    "@type": "xsd:date"
+                },
+                "properties": {
+                    "@id": "edc:properties",
+                    "@context": {
+                        "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.properties.jsonld"
+                    }
+                }
+            }
+        }
+    }
+}
