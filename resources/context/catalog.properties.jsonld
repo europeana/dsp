@@ -1,0 +1,63 @@
+{
+  "@context": {
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "edm": "http://www.europeana.eu/schemas/edm/",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "locn": "http://www.w3.org/ns/locn#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "spdx": "http://spdx.org/rdf/terms#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    
+    "title": {
+        "@id": "dct:title",
+        "@container": "@language"
+    },
+    "description": {
+        "@id": "dct:description",
+        "@container": "@language"
+    },
+    "publisher": {
+        "@id": "dct:publisher",
+        "@type": "@id"
+    },
+    "homepage": {
+        "@id": "dcat:homepage",
+        "@type": "@id"
+    },
+    "license": {
+        "@id": "dct:license",
+        "@type": "@id"
+    },
+    "themes": {
+        "@id": "http://www.w3.org/ns/dcat#themeTaxonomy",
+        "@type": "@id",
+        "@container": "@set"
+    },
+    "ConceptScheme": {
+        "@id": "skos:ConceptScheme",
+        "@container": "@set"
+        "@context": {
+            "title": {
+                "@id": "dct:title",
+                "@container": "@language"
+            }
+        }
+    },
+    "Agent": {
+        "@id": "foaf:Agent",
+        "@context": {
+            "name": {
+                "@id": "foaf:name",
+                "@container": "@language"
+            },
+            "type": {
+                "@id": "dct:type",
+                "@type": "@id"
+            }
+        }
+    }
+}
