@@ -16,8 +16,8 @@
   "publisher": "http://data.europeana.eu/organization/4427",
   "homepage": "https://www.europeana.eu/catalogue",
   "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "themes": {
+  "themes": [
     "http://publications.europa.eu/resource/authority/data-theme",
     "http://data.europeana.eu/scheme/entity"
-  }
+  ]
 }
