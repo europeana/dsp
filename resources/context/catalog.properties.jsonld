@@ -19,7 +19,7 @@
             "@type": "@id"
         },
         "homepage": {
-            "@id": "dcat:homepage",
+            "@id": "foaf:homepage",
             "@type": "@id"
         },
         "license": {
@@ -30,16 +30,6 @@
             "@id": "dcat:themeTaxonomy",
             "@type": "@id",
             "@container": "@set"
-        },
-        "ConceptScheme": {
-            "@id": "skos:ConceptScheme",
-            "@container": "@set",
-            "@context": {
-                "title": {
-                    "@id": "dct:title",
-                    "@container": "@language"
-                }
-            }
         },
         "Agent": {
             "@id": "foaf:Agent",
@@ -53,6 +43,17 @@
                     "@type": "@id"
                 }
             }
-        }
+        },
+        "ConceptScheme": {
+            "@id": "skos:ConceptScheme",
+            "@container": "@set",
+            "@context": {
+                "title": {
+                    "@id": "dct:title",
+                    "@container": "@language"
+                }
+            }
+        },
+        "Document": "foaf:Document"
     }
 }
