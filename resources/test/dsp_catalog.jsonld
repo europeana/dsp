@@ -5,8 +5,8 @@
   
     "@id": "http://data.europeana.eu/dataset/",
     "@type": "Catalog",
-    "releaseDate": "2027-01-31"
-    "modificationDate": "2027-09-01"
+    "releaseDate": "2027-01-31",
+    "modificationDate": "2027-09-01",
     "title" : {
         "en": "Dataset Catalogue of the common European data space for cultural heritage"
     },
@@ -24,9 +24,9 @@
         "@id": "https://www.europeana.eu/catalogue",
         "@type": "Document"
     }
-    "license": "https://creativecommons.org/publicdomain/zero/1.0/"
-    "themes": {
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "themes": [
         "http://publications.europa.eu/resource/authority/data-theme",
         "http://data.europeana.eu/scheme/entity"
-    }
+    ]
 }
