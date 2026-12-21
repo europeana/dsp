@@ -1,38 +1,69 @@
 {
-  "@context": {
-      "dcat": "http://www.w3.org/ns/dcat#",
-      "dct": "http://purl.org/dc/terms/",
-      "xsd": "http://www.w3.org/2001/XMLSchema#",
-        
-      "Dataset": {
-        "@id": "dcat:Dataset",
-        "@context": {
-          "@propagate": true,
-          "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/dataset.properties.jsonld",
-          "releaseDate": {
-              "@id": "dct:issued",
-              "@type": "xsd:date"
-          },
-          "modificationDate": {
-              "@id": "dct:modified",
-              "@type": "xsd:date"
-          }
-        }
-      },
-      "Distribution": {
-        "@id": "dcat:Distribution",
-        "@context": {
-          "@propagate": true,
-          "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/distribution.properties.jsonld",
-          "releaseDate": {
-              "@id": "dct:issued",
-              "@type": "xsd:date"
-          },
-          "modificationDate": {
-              "@id": "dct:modified",
-              "@type": "xsd:date"
-          }
-        }
-      }
+    "@context": {
+        "dcat": "http://www.w3.org/ns/dcat#",
+        "dct": "http://purl.org/dc/terms/",
+        "odrl": "http://www.w3.org/ns/odrl/2/",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+
+        "Catalogue": {
+            "@id": "dcat:Catalog",
+            "@context": {
+                "@propagate": true,
+                "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/catalog.properties.jsonld"
+                "releaseDate": {
+                    "@id": "dct:issued",
+                    "@type": "xsd:date"
+                },
+                "modificationDate": {
+                    "@id": "dct:modified",
+                    "@type": "xsd:date"
+                },
+                "dataset": {
+                    "@id": "dcat:dataset",
+                    "@type": "@id",
+                    "@container": "@set"
+                }
+            }
+        },
+        "Dataset": {
+            "@id": "dcat:Dataset",
+            "@context": {
+                "@propagate": true,
+                "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/dataset.properties.jsonld",
+                "releaseDate": {
+                    "@id": "dct:issued",
+                    "@type": "xsd:date"
+                },
+                "modificationDate": {
+                    "@id": "dct:modified",
+                    "@type": "xsd:date"
+                },
+                "datasetDistribution": {
+                    "@id": "dcat:distribution",
+                    "@type": "@id",
+                    "@container": "@set"
+                }
+            }
+        },
+        "Distribution": {
+            "@id": "dcat:Distribution",
+            "@context": {
+                "@propagate": true,
+                "@import": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/distribution.properties.jsonld",
+                "releaseDate": {
+                    "@id": "dct:issued",
+                    "@type": "xsd:date"
+                },
+                "modificationDate": {
+                    "@id": "dct:modified",
+                    "@type": "xsd:date"
+                },
+                "hasPolicy": {
+                    "@id": "odrl:hasPolicy",
+                    "@type": "@id"
+                }
+            }
+        },
+        "Policy": "odrl:Policy"
     }
 }
