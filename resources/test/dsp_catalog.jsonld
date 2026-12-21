@@ -23,7 +23,7 @@
     "homepage": {
         "@id": "https://www.europeana.eu/catalogue",
         "@type": "Document"
-    }
+    },
     "license": "https://creativecommons.org/publicdomain/zero/1.0/",
     "themes": [
         "http://publications.europa.eu/resource/authority/data-theme",
