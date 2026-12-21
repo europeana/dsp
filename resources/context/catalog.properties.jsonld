@@ -1,56 +1,57 @@
 {
-  "@context": {
-    "dcat": "http://www.w3.org/ns/dcat#",
-    "dct": "http://purl.org/dc/terms/",
-    "foaf": "http://xmlns.com/foaf/0.1/",
-    "skos": "http://www.w3.org/2004/02/skos/core#",
-    "xsd": "http://www.w3.org/2001/XMLSchema#",
-    
-    "title": {
-        "@id": "dct:title",
-        "@container": "@language"
-    },
-    "description": {
-        "@id": "dct:description",
-        "@container": "@language"
-    },
-    "publisher": {
-        "@id": "dct:publisher",
-        "@type": "@id"
-    },
-    "homepage": {
-        "@id": "dcat:homepage",
-        "@type": "@id"
-    },
-    "license": {
-        "@id": "dct:license",
-        "@type": "@id"
-    },
-    "themes": {
-        "@id": "dcat:themeTaxonomy",
-        "@type": "@id",
-        "@container": "@set"
-    },
-    "ConceptScheme": {
-        "@id": "skos:ConceptScheme",
-        "@container": "@set",
-        "@context": {
-            "title": {
-                "@id": "dct:title",
-                "@container": "@language"
+    "@context": {
+        "dcat": "http://www.w3.org/ns/dcat#",
+        "dct": "http://purl.org/dc/terms/",
+        "foaf": "http://xmlns.com/foaf/0.1/",
+        "skos": "http://www.w3.org/2004/02/skos/core#",
+        "xsd": "http://www.w3.org/2001/XMLSchema#",
+        
+        "title": {
+            "@id": "dct:title",
+            "@container": "@language"
+        },
+        "description": {
+            "@id": "dct:description",
+            "@container": "@language"
+        },
+        "publisher": {
+            "@id": "dct:publisher",
+            "@type": "@id"
+        },
+        "homepage": {
+            "@id": "dcat:homepage",
+            "@type": "@id"
+        },
+        "license": {
+            "@id": "dct:license",
+            "@type": "@id"
+        },
+        "themes": {
+            "@id": "dcat:themeTaxonomy",
+            "@type": "@id",
+            "@container": "@set"
+        },
+        "ConceptScheme": {
+            "@id": "skos:ConceptScheme",
+            "@container": "@set",
+            "@context": {
+                "title": {
+                    "@id": "dct:title",
+                    "@container": "@language"
+                }
             }
-        }
-    },
-    "Agent": {
-        "@id": "foaf:Agent",
-        "@context": {
-            "name": {
-                "@id": "foaf:name",
-                "@container": "@language"
-            },
-            "type": {
-                "@id": "dct:type",
-                "@type": "@id"
+        },
+        "Agent": {
+            "@id": "foaf:Agent",
+            "@context": {
+                "name": {
+                    "@id": "foaf:name",
+                    "@container": "@language"
+                },
+                "type": {
+                    "@id": "dct:type",
+                    "@type": "@id"
+                }
             }
         }
     }
