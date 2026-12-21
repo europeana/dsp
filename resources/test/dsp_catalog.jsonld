@@ -28,5 +28,6 @@
     "themes": [
         "http://publications.europa.eu/resource/authority/data-theme",
         "http://data.europeana.eu/scheme/entity"
-    ]
+    ],
+    "dataset": []
 }
