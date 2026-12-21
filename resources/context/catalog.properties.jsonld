@@ -33,7 +33,7 @@
     },
     "ConceptScheme": {
         "@id": "skos:ConceptScheme",
-        "@container": "@set"
+        "@container": "@set",
         "@context": {
             "title": {
                 "@id": "dct:title",
