@@ -1,23 +1,25 @@
 {
-  "@context": [
-    "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/edc_catalog.jsonld"
-  ],
-
-  "@id": "http://data.europeana.eu/dataset/",
-  "@type": "Catalog",
-  "releaseDate": "2027-01-31",
-  "modificationDate": "2027-09-01",
-  "title" : {
-    "en": "Dataset Catalogue of the common European data space for cultural heritage"
-  },
-  "description": {
-    "en": "The Dataset Catalogue of the Common European data space for cultural heritage is a centralised discovery registry that indexes and documents digital cultural heritage datasets from museums, libraries, archives, and galleries across Europe. Aligned with European interoperability standards (DCAT-AP) and structured around specialised cultural heritage datasheets, it provides researchers, creatives, and technologists with transparent, machine-readable context—covering provenance, licensing, and ethical guidelines—to enable the responsible computational reuse of Europe's digitised cultural assets."
-  },
-  "publisher": "http://data.europeana.eu/organization/4427",
-  "homepage": "https://www.europeana.eu/catalogue",
-  "license": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "themes": [
-    "http://publications.europa.eu/resource/authority/data-theme",
-    "http://data.europeana.eu/scheme/entity"
-  ]
+    "@context": [
+      "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/edc_catalog.jsonld"
+    ],
+  
+    "@id": "http://data.europeana.eu/dataset/",
+    "@type": "Catalog",
+    "releaseDate": "2027-01-31",
+    "modificationDate": "2027-09-01",
+    "properties": {
+        "title" : {
+          "en": "Dataset Catalogue of the common European data space for cultural heritage"
+        },
+        "description": {
+          "en": "The Dataset Catalogue of the Common European data space for cultural heritage is a centralised discovery registry that indexes and documents digital cultural heritage datasets from museums, libraries, archives, and galleries across Europe. Aligned with European interoperability standards (DCAT-AP) and structured around specialised cultural heritage datasheets, it provides researchers, creatives, and technologists with transparent, machine-readable context—covering provenance, licensing, and ethical guidelines—to enable the responsible computational reuse of Europe's digitised cultural assets."
+        },
+        "publisher": "http://data.europeana.eu/organization/4427",
+        "homepage": "https://www.europeana.eu/catalogue",
+        "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "themes": [
+          "http://publications.europa.eu/resource/authority/data-theme",
+          "http://data.europeana.eu/scheme/entity"
+        ]
+    }
 }
