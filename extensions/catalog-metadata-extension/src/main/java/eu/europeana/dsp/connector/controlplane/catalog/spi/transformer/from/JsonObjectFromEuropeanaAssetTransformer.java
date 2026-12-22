@@ -1,6 +1,7 @@
 package eu.europeana.dsp.connector.controlplane.catalog.spi.transformer.from;
 
 import eu.europeana.dsp.connector.controlplane.catalog.spi.definitions.EuropeanaDistribution;
+import eu.europeana.dsp.connector.controlplane.catalog.spi.dereference.DereferencingProcessor;
 import jakarta.json.JsonBuilderFactory;
 import jakarta.json.JsonObject;
 import org.eclipse.edc.connector.controlplane.asset.spi.domain.Asset;
@@ -18,11 +19,13 @@ import static eu.europeana.dsp.connector.controlplane.catalog.spi.DspVocabulary.
 public class JsonObjectFromEuropeanaAssetTransformer extends JsonObjectFromAssetTransformer {
 
     private final JsonBuilderFactory jsonFactory;
+    private final DereferencingProcessor processor;
 
     public JsonObjectFromEuropeanaAssetTransformer(JsonBuilderFactory jsonFactory, TypeManager typeManager,
-                                                   String typeContext) {
+                                                   String typeContext, DereferencingProcessor processor) {
         super(jsonFactory, typeManager, typeContext);
         this.jsonFactory = jsonFactory;
+        this.processor = processor;
     }
 
     @Override
@@ -31,6 +34,9 @@ public class JsonObjectFromEuropeanaAssetTransformer extends JsonObjectFromAsset
 
         // Extract Europeana distributions.
         var distributionsValue = properties.remove(EUROPEANA_DISTRIBUTIONS);
+
+        // dereference properties
+        processor.process(properties);
 
         if (!(distributionsValue instanceof List<?> distributions) || distributions.isEmpty()) {
             // No Europeana distributions: use standard EDC transformation.

@@ -1,5 +1,6 @@
 package eu.europeana.dsp.connector.controlplane.catalog.spi.extension;
 
+import eu.europeana.dsp.connector.controlplane.catalog.spi.dereference.DereferencingProcessor;
 import eu.europeana.dsp.connector.controlplane.catalog.spi.transformer.from.JsonObjectFromEuropeanaAssetTransformer;
 import eu.europeana.dsp.connector.controlplane.catalog.spi.transformer.to.JsonObjectToEuropeanaAssetTransformer;
 import jakarta.json.Json;
@@ -37,6 +38,9 @@ public class EuropeanaAssetTransformerExtension implements ServiceExtension {
     @Inject
     TypeManager typeManager;
 
+    @Inject
+    DereferencingProcessor dereferencingProcessor;
+
     @Override
     public String name() {
         return NAME;
@@ -52,11 +56,12 @@ public class EuropeanaAssetTransformerExtension implements ServiceExtension {
                 .register(
                         new JsonObjectToEuropeanaAssetTransformer(new JsonObjectToAssetTransformer())
                 );
-
         transformerRegistry
                 .forContext(MANAGEMENT_API_CONTEXT)
                 .register(
-                        new JsonObjectFromEuropeanaAssetTransformer(jsonFactory,typeManager, JSON_LD)
+                        new JsonObjectFromEuropeanaAssetTransformer(jsonFactory,typeManager, JSON_LD,
+                                dereferencingProcessor
+                                )
                 );
     }
 }
