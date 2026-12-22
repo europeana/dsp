@@ -36,7 +36,6 @@ public class DereferencingProcessor {
             if (propertyKey == null) {
                 continue;
             }
-
             Object value = properties.get(propertyKey);
             if (!(value instanceof String entityId) || entityId.isBlank()) {
                 continue;
@@ -53,7 +52,6 @@ public class DereferencingProcessor {
                     if (response == null) {
                         continue;
                     }
-
                     Object entity = applyPipeline(rule, response);
                     if (entity != null) {
                         properties.put(propertyKey, entity);

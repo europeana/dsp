@@ -19,4 +19,8 @@ public final class DereferencingFields {
     public static final String LANGUAGE            = "language";
     public static final String ACCRUAL_PERIODICITY = "accrualPeriodicity";
     public static final String  SOURCE_DATASET     = "sourceDataset";
+    public static final String  LANDING_PAGE       = "landingPage";
+    public static final String  HOMEPAGE           = "homepage";
+
+
 }

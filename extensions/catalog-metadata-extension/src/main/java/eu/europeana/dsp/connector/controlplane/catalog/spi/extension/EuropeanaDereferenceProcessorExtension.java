@@ -3,6 +3,7 @@ package eu.europeana.dsp.connector.controlplane.catalog.spi.extension;
 import eu.europeana.dsp.connector.controlplane.catalog.spi.dereference.*;
 import eu.europeana.dsp.connector.controlplane.catalog.spi.dereference.impl.HttpDereferencer;
 import eu.europeana.dsp.connector.controlplane.catalog.spi.dereference.impl.InternalAssetDereferencer;
+import eu.europeana.dsp.connector.controlplane.catalog.spi.dereference.impl.NoOpDereferencer;
 import eu.europeana.dsp.controlplane.store.sql.assetindex.EuropeanaSqlAssetIndex;
 import org.eclipse.edc.runtime.metamodel.annotation.Extension;
 import org.eclipse.edc.runtime.metamodel.annotation.Inject;
@@ -37,7 +38,9 @@ public class EuropeanaDereferenceProcessorExtension implements ServiceExtension 
                 DereferencingStrategy.HTTP,
                 new HttpDereferencer(),
                 DereferencingStrategy.INTERNAL,
-                new InternalAssetDereferencer(europeanaSqlAssetIndex));
+                new InternalAssetDereferencer(europeanaSqlAssetIndex),
+                DereferencingStrategy.NO_OP,
+                new NoOpDereferencer());
     }
 
 

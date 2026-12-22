@@ -63,6 +63,20 @@ public class DereferencingConfiguration {
             new DereferencingRule(
                     SOURCE_DATASET,
                     List.of(DereferencingStrategy.INTERNAL),
-                        null)
+                        null
+            ),
+            new DereferencingRule(
+                    LANDING_PAGE,
+                    List.of(DereferencingStrategy.NO_OP),
+                    setType(FOAF.Document)
+                            .andThen(retainProperties(Set.of(RDF.type)))
+                            .andThen(mapper())
+            ),
+            new DereferencingRule(
+                    HOMEPAGE,
+                    List.of(DereferencingStrategy.NO_OP),
+                    setType(FOAF.Document)
+                            .andThen(retainProperties(Set.of(RDF.type)))
+                            .andThen(mapper()))
     );
 }
