@@ -30,6 +30,7 @@ public class InternalAssetDereferencer implements Dereferencer<Map<String, Objec
         filtered.put("@id", id);
         filtered.put("@type", "Dataset");
         filtered.put(DCTerms.title.getURI(), properties.get(DCTerms.title.getURI()));
+        filtered.put(DCTerms.description.getURI(), properties.get(DCTerms.description.getURI()));
         return filtered;
     }
 

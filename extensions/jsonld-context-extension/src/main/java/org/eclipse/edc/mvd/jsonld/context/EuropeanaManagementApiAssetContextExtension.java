@@ -8,6 +8,8 @@ import org.eclipse.edc.runtime.metamodel.annotation.Inject;
 import org.eclipse.edc.spi.system.ServiceExtension;
 import org.eclipse.edc.spi.system.ServiceExtensionContext;
 
+import java.net.URI;
+
 import static org.eclipse.edc.api.management.ManagementApi.MANAGEMENT_SCOPE;
 import static org.eclipse.edc.api.management.ManagementApi.MANAGEMENT_SCOPE_V4;
 
@@ -25,7 +27,7 @@ import static org.eclipse.edc.api.management.ManagementApi.MANAGEMENT_SCOPE_V4;
 public class EuropeanaManagementApiAssetContextExtension implements ServiceExtension {
 
     public static final String NAME         = "Europeana Management API : Asset Context Extension";
-    private static final String CONTEXT_URL = "https://api.test.eanadev.org/context/edc.jsonld";
+    private static final String CONTEXT_URL = "https://api.test.eanadev.org/schema/context/edc/asset.jsonld";
 
     @Inject
     private JsonLd jsonLd;
@@ -34,6 +36,16 @@ public class EuropeanaManagementApiAssetContextExtension implements ServiceExten
     public void initialize(ServiceExtensionContext context) {
         jsonLd.registerContext(CONTEXT_URL, MANAGEMENT_SCOPE_V4);
         jsonLd.registerContext(CONTEXT_URL, MANAGEMENT_SCOPE);
+
+        jsonLd.registerCachedDocument(
+                "/schema/context/edc/dataset.properties.jsonld",
+                URI.create("https://api.test.eanadev.org/schema/context/edc/dataset.properties.jsonld")
+        );
+
+        jsonLd.registerCachedDocument(
+                "/schema/context/edc/distribution.properties.jsonld",
+                URI.create("https://api.test.eanadev.org/schema/context/edc/distribution.properties.jsonld")
+        );
 
         context.getMonitor().info("Registered Europeana JSON-LD context for scope: [" +
                 MANAGEMENT_SCOPE_V4 + ", " + MANAGEMENT_SCOPE + "]");

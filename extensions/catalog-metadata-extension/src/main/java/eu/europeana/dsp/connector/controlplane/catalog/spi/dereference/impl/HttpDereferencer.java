@@ -14,6 +14,7 @@ import org.apache.hc.core5.net.URIBuilder;
 import org.apache.jena.rdf.model.Model;
 import org.apache.jena.rdf.model.ModelFactory;
 import org.apache.jena.rdf.model.Resource;
+import org.eclipse.edc.spi.monitor.Monitor;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -30,19 +31,18 @@ import java.nio.charset.Charset;
  */
 public class HttpDereferencer implements Dereferencer<Resource>, AutoCloseable{
 
-    private static final Logger LOGGER = LoggerFactory.getLogger(HttpDereferencer.class);
-
+    private final Monitor monitor;
     private final CloseableHttpClient httpClient;
     private final ResponseCache<Model> cache = new ResponseCache<>();
 
-    public HttpDereferencer() {
+    public HttpDereferencer(Monitor monitor) {
+        this.monitor = monitor;
         HttpClientBuilder httpClientBuilder = HttpClients.custom().setRedirectStrategy(new DefaultRedirectStrategy());
         this.httpClient = httpClientBuilder.build();
     }
 
     @Override
     public Resource dereferenceById(String id) throws Exception {
-        System.out.println(cache.getAllPresentKeys());
         Model cachedModel = cache.get(id);
         if (cachedModel == null) {
             URI uri = new URIBuilder(id).build();
@@ -89,13 +89,13 @@ public class HttpDereferencer implements Dereferencer<Resource>, AutoCloseable{
      * @return a Jena model populated with the RDF content from the response body
      * @throws DereferencingException if the response status is not 200 or the response body cannot be read
      */
-    private static Model handleResponse(ClassicHttpResponse rsp, String url) throws DereferencingException {
+    private Model handleResponse(ClassicHttpResponse rsp, String url) throws DereferencingException {
         Model model = ModelFactory.createDefaultModel();
         try (rsp) {
             int statusCode = rsp.getCode();
             if ( statusCode != 200 ) {
                 String body = IOUtils.toString(rsp.getEntity().getContent(), Charset.defaultCharset());
-                LOGGER.error("Error downloading the url {} - {}", url, body);
+                monitor.severe("Error downloading the url %s - %s".formatted(url, body));
                 throw new DereferencingException("Error downloading the url + " + url + ", server returned " + statusCode);
             }
             try (InputStream in = rsp.getEntity().getContent()) {

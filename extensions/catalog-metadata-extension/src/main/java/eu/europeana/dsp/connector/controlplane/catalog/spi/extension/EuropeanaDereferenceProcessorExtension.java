@@ -9,6 +9,7 @@ import org.eclipse.edc.runtime.metamodel.annotation.Extension;
 import org.eclipse.edc.runtime.metamodel.annotation.Inject;
 import org.eclipse.edc.runtime.metamodel.annotation.Provider;
 import org.eclipse.edc.runtime.metamodel.annotation.Provides;
+import org.eclipse.edc.spi.monitor.Monitor;
 import org.eclipse.edc.spi.system.ServiceExtension;
 import org.eclipse.edc.spi.system.ServiceExtensionContext;
 
@@ -25,6 +26,9 @@ public class EuropeanaDereferenceProcessorExtension implements ServiceExtension 
     @Inject
     EuropeanaSqlAssetIndex europeanaSqlAssetIndex;
 
+    @Inject
+    Monitor monitor;
+
     @Override
     public String name() {
         return NAME;
@@ -36,7 +40,7 @@ public class EuropeanaDereferenceProcessorExtension implements ServiceExtension 
         // initialise dereferencers for the dereferencing types
         dereferencers = Map.of(
                 DereferencingStrategy.HTTP,
-                new HttpDereferencer(),
+                new HttpDereferencer(monitor),
                 DereferencingStrategy.INTERNAL,
                 new InternalAssetDereferencer(europeanaSqlAssetIndex),
                 DereferencingStrategy.NO_OP,
@@ -46,7 +50,7 @@ public class EuropeanaDereferenceProcessorExtension implements ServiceExtension 
 
     @Provider
     public DereferencingProcessor dereferencingProcessor() {
-        DereferencingProcessor processor = new DereferencingProcessor(dereferencers);
+        DereferencingProcessor processor = new DereferencingProcessor(dereferencers, monitor);
         return processor;
     }
 }
