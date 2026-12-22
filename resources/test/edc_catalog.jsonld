@@ -1,8 +1,5 @@
 {
-    "@context": [
-      "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/edc_catalog.jsonld"
-    ],
-  
+    "@context": "https://api.test.eanadev.org/schema/context/edc/catalog.jsonld",
     "@id": "http://data.europeana.eu/dataset/",
     "@type": "Catalog",
     "releaseDate": "2027-01-31",
