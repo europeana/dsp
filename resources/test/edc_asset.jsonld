@@ -1,5 +1,5 @@
 {
-    "@context": "https://raw.githubusercontent.com/europeana/dsp/refs/heads/new-contexts/resources/context/asset.jsonld",
+    "@context": "https://api.test.eanadev.org/schema/context/edc/asset.jsonld",
 
     "@type" : "Asset",
     "releaseDate": "2026-01-15",
